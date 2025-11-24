@@ -1,0 +1,59 @@
+html body {
+    background-color: rgb(229, 229, 219);
+    font-family: Montserrat;
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+
+.center {
+    text-align: center;
+}
+
+.narrow {
+    max-width: 500px !important;
+    margin: 0 auto !important;
+}
+
+.violet {
+    background-color: rgb(73, 54, 89);
+    color: rgb(229, 229, 219);
+}
+
+.violettext {
+    color: rgb(73, 54, 89) !important;
+}
+
+.cthruviolet {
+    background-color: rgba(73, 54, 89, 0.382);
+}
+
+.roundcorners {
+    border-radius: 20px !important;
+}
+
+.padding {
+    padding: 20px;
+}
+
+.whitea a {
+    color: rgb(229, 229, 219) !important;
+    text-decoration: none;
+}
+
+.violetbtn {
+    border: none !important;
+    background-color: rgb(73, 54, 89) !important;
+    color: rgb(229, 229, 219) !important;
+}
+
+.footer {
+    margin-top: 0px;
+    letter-spacing: 5px;
+    bottom: 0;
+	vertical-align: middle;
+	position: fixed;
+	width: 100%;
+	padding: 10px;
+	text-align: center;
+	height: 45px;
+}
